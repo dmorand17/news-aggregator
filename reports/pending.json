@@ -1782,5 +1782,437 @@
     "category": "News Sites",
     "published": "2026-11-28T20:45:00+00:00",
     "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
+  },
+  {
+    "title": "d1.3-ultra (2 minute read)",
+    "url": "https://x.com/liquidai/status/2126374995399975380?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console."
+  },
+  {
+    "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe) (17 minute read)",
+    "url": "https://flaviocopes.com/google-ai-account-bans/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated fraud signals. While the ban was not caused by normal Antigravity usage, it highlights the risk of "
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? (9 minute read)",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun."
+  },
+  {
+    "title": "The State of AI Evaluation: Models, Agents, Products, and Physical AI (27 minute read)",
+    "url": "https://pengandy.com/blog/2026/evals/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality."
+  },
+  {
+    "title": "Comments on Anthropic's Strategy (67 minute read)",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reco"
+  },
+  {
+    "title": "NVIDIA Releases Nemotron's 30B Image Generator (8 minute read)",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance."
+  },
+  {
+    "title": "Sophon-Realtime v1 (GitHub Repo)",
+    "url": "https://github.com/adventists-ai/sophon-realtime?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available."
+  },
+  {
+    "title": "Auto Ontology (GitHub Repo)",
+    "url": "https://github.com/NVIDIA/auto-ontology?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which "
+  },
+  {
+    "title": "Code-Driven Illustrations Are More Useful Than Image Models (4 minute read)",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism."
+  },
+  {
+    "title": "Reflections from Vibecheck, the formal methods hackathon (29 minute read)",
+    "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hacka"
+  },
+  {
+    "title": "Take AI from pilot to production with AWS (Sponsor)",
+    "url": "https://aws.amazon.com/ai/agentic-ai/?trk=e42ab25e-7938-413e-a7c5-b000d0a4499c",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "The AWS Generative AI Innovation Center reports a 73% pilot-to-production rate, 2x the industry baseline. See how Amazon Web Services (AWS) gets AI into production."
+  },
+  {
+    "title": "Amazon Bedrock AgentCore (Sponsor)",
+    "url": "https://aws.amazon.com/bedrock/agentcore/?trk=e42ab25e-7938-413e-a7c5-b000d0a4499c",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Build, run and scale every agent on one platform from Amazon Web Services (AWS), with security enforced in infrastructure and spend attributed per agent. Learn more."
+  },
+  {
+    "title": "Google develops Bundles and Agent creation for Antigravity (1 minute read)",
+    "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity."
+  },
+  {
+    "title": "Designing functions for AI isn't the same as designing them for humans (20 minute read)",
+    "url": "https://www.nijho.lt/post/designing-functions-for-ai/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage."
+  },
+  {
+    "title": "R&D compute explains much of Anthropic's acceleration (1 minute read)",
+    "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Anthropic's R&amp;D acceleration comes as much from scaling R&amp;D compute as from AI productivity gains."
+  },
+  {
+    "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)",
+    "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Verified Garbage is an experimental cryptography library written entirely by LLMs."
+  },
+  {
+    "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)",
+    "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility."
+  },
+  {
+    "title": "CloudFormation adds 206 resource types across 88 services (1 minute read)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "AWS CloudFormation added support for 206 resource types across 88 services, including EC2 Snapshot and Bedrock AgentCore PolicyEngine. Cloud Control API supports the same additions, plus 224 read-only resource types across 99 services for discovering and inspecting existing infrastructure. Availability follows the underlying services' regional coverage."
+  },
+  {
+    "title": "Nearly 2B credentials exposed in a publicly accessible database (12 minute read)",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "A publicly accessible, unencrypted database exposed approximately 2 billion credentials stolen by infostealer malware. The records included email addresses, passwords, session tokens, and cookies from various online services. It is 13 times larger than a previous exposure of 149 million logins reported earlier this year."
+  },
+  {
+    "title": "One pull request, two walls: Onboarding teams onto a shared EKS platform (6 minute read)",
+    "url": "https://platformengineering.org/blog/one-pull-request-two-walls-onboarding-teams-shared-eks-platform?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "An EKS reference platform uses a two-wall model combining Argo CD project restrictions with Kubernetes RBAC sync impersonation to isolate tenants. Teams onboard with one pull request that creates a directory, which automatically provisions a locked-down namespace and project. The model limits each tenant to 2 CPUs, 4 GiB of memory requested, and refuses dangerous kinds like RoleBinding to prevent privilege escalation."
+  },
+  {
+    "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency (12 minute read)",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "LinkedIn's Database Pin is a short-lived routing record that enables zero-downtime database migrations with strong read-after-write consistency. The mechanism relies on a key-value store with TTL support to pin an entity's traffic to a specific database until replication catches up. It successfully migrated LinkedIn's Business Platform from Oracle to MySQL without data loss or customer-facing incidents."
+  },
+  {
+    "title": "App Store Compliance Playbook (GitHub Repo)",
+    "url": "https://github.com/mjmirza/app-store-compliance?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "App-store-compliance helps developers avoid common App Store and Google Play rejections with a pre-submission guard and reference playbook. The repo documents 128 rejection patterns and fixes, 117 tracked compliance deadlines, and runs local scans to identify risks before submission."
+  },
+  {
+    "title": "micko (GitHub Repo)",
+    "url": "https://github.com/ficaa1/micko?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "micko is a keyboard-first terminal interface for Argo Workflows with searchable step logs, workflow filtering, and execution timelines that highlight the critical path. It explains failures using recorded workflow evidence and supports confirmed actions such as retry, suspend, and resubmit. Cluster profiles can manage port forwarding automatically."
+  },
+  {
+    "title": "OWASP API Security risks explained and how to prevent them (8 minute read)",
+    "url": "https://www.harness.io/blog/owasp-api-security-top-10?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Harness explains the ten risks in OWASP's 2023 API Security Top 10, noting that three of the top five are authorization failures led by Broken Object Level Authorization. It recommends server-side authorization checks, a live API inventory, and business logic testing."
+  },
+  {
+    "title": "What are AI SRE agents in the age of agentic engineering platforms? (10 minute read)",
+    "url": "https://platformengineering.org/blog/what-are-ai-sre-agents-agentic-engineering-platforms?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Platform engineer Artem Lajko evaluated the Ciroos AI SRE Teammate, which diagnosed a framework breaking change in under 2 minutes versus about 30 minutes manually. He argues that AI SRE agents differ from observability add-ons by working across code, infrastructure, telemetry, and chat."
+  },
+  {
+    "title": "Automating the 2 AM triage: How Domino's upleveled its AI for incident response (4 minute read)",
+    "url": "https://newrelic.com/blog/observability/dominos-ai-incident-response?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Domino's automated its 2 AM incident triage by combining granular monitoring with AI runbooks and the New Relic MCP server. Root cause identification for sales-impacting issues dropped from 30 to 45 minutes to about 10 minutes."
+  },
+  {
+    "title": "Automated modernization that never stops (Sponsor)",
+    "url": "https://aws.amazon.com/transform/continuous-modernization/?trk=48356c9e-41df-4dd9-b213-6cca31af1583",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "AWS Transform \u2013 continuous modernization uses agents to remediate tech debt on an ongoing basis. See how agents keep your code base AI-ready."
+  },
+  {
+    "title": "Elastic Load Balancing for Envoy is now generally available (2 minute read)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "AWS made Elastic Load Balancing for Envoy generally available."
+  },
+  {
+    "title": "Stop Fighting Rego: Infrastructure Assistant Now Writes and Tests Your Policies (4 minute read)",
+    "url": "https://spacelift.io/blog/introducing-upgraded-policy-experience-with-intelligence?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Spacelift's Infrastructure Assistant now drafts, tests, and explains Rego policies against the real input schema."
+  },
+  {
+    "title": "Amazon CloudWatch Omni now integrates with PagerDuty (1 minute read)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Amazon CloudWatch Omni now automatically opens PagerDuty incidents when an Omni alert fires."
+  },
+  {
+    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T23:06:28+00:00",
+    "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]"
+  },
+  {
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T20:32:52+00:00",
+    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]"
+  },
+  {
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T19:14:07+00:00",
+    "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]"
+  },
+  {
+    "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:15:41+00:00",
+    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]"
+  },
+  {
+    "title": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:10:04+00:00",
+    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]"
+  },
+  {
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:03:11+00:00",
+    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]"
+  },
+  {
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-30T13:14:30+00:00",
+    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]"
+  },
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-11-29T21:43:48+00:00",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]"
+  },
+  {
+    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T21:17:40+00:00",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
+    "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T20:09:28+00:00",
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+    "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T17:00:00+00:00",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T16:44:41+00:00",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T16:15:45+00:00",
+    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+  },
+  {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:59:45+00:00",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+  },
+  {
+    "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:45:19+00:00",
+    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T15:05:53+00:00",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+  },
+  {
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T14:23:06+00:00",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T14:11:43+00:00",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-30T13:47:50+00:00",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-29T21:54:57+00:00",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+  },
+  {
+    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-11-29T21:29:31+00:00",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+  },
+  {
+    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Start one conversation, and Claude runs the work in parallel threads."
+  },
+  {
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US)."
+  },
+  {
+    "title": "2.1.333",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-333",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-11-30T22:36:33+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added REVIEW.md support to <code>/code-review</code>: local reviews now follow the root REVIEW.md on your repository's default branch</li>\n<li>Added the ability for Claude to stop one running agent of a workflow while the others continue</li>\n<li>Gateway: Added <code>error.details.error_code: spend_limit_reached</code> to the 429 for a user's reached spend limit</li>\n<li>Added <code>CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1</code> to stop a slow Power"
   }
 ]
