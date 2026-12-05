@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-05T19:49:32+00:00",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]"
+  },
+  {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-05T15:00:00+00:00",
+    "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]"
+  },
+  {
+    "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-05T18:51:03+00:00",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-05T16:45:11+00:00",
+    "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-05T01:29:08+00:00",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+  }
+]
