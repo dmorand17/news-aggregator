@@ -78,5 +78,421 @@
     "category": "News Sites",
     "published": "2026-12-05T20:22:40+00:00",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+  },
+  {
+    "title": "\"Where Did My Tokens Go?\" - watch CJ Avilla from Anthropic debug with Sentry (Sponsor)",
+    "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&amp;utm_medium=paid-community&amp;utm_campaign=agenttracing-fy27q4-anthropicworkshop&amp;utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens&amp;utm_term=2026-12-07",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "CJ Avilla - member of technical staff from Anthropic - sent his Claude Platform OpenTelemetry data to Sentry andfound an old project still burning tokens.This recorded workshop (ungated) follows that trace, and the next one. You'll learn how to find ghost token burn, implement Sentry tracing on Claude agent tool calls, and where to fix problems - the prompt, the tool, or the service behind it.Watch the recorded workshop - no email required"
+  },
+  {
+    "title": "OpenAI and Anthropic Joint Statement on Cryptography (2 minute read)",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards."
+  },
+  {
+    "title": "Gemini 4 Neon pushes usage to \u2018all-time highs,' Sundar Pichai says (1 minute read)",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled."
+  },
+  {
+    "title": "Benchmarking the benchmarks (37 minute read)",
+    "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended t"
+  },
+  {
+    "title": "Inference Routing (30 minute read)",
+    "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more."
+  },
+  {
+    "title": "Measuring model capabilities for pacing the frontier (17 minute read)",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements."
+  },
+  {
+    "title": "For teams running SAP + AWS processes, the hardest part is the handoff (Sponsor)",
+    "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?utm_source=tldr&amp;utm_medium=listing&amp;utm_campaign=ai_secondary&amp;sp=h1475RQLg2B2-o2h4Spbri9s",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Polling SAP from Step Functions every minute for six hours means 1,000+ state transitions, hundreds of Lambda invocations per run and risks false alarms. See how RunMyJobs by Redwood works alongside Step Functions to hand off between SAP and AWS. Read the ungated guide or schedule an AWS orchestration demo."
+  },
+  {
+    "title": "Google DeepMind's Formal Papers (GitHub Repo)",
+    "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems."
+  },
+  {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (12 minute read)",
+    "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average."
+  },
+  {
+    "title": "OpenAI Preprint Claims to Disprove Smooth Poincar\u00e9 Conjecture (GitHub Repo)",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincar\u00e9 conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors."
+  },
+  {
+    "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says (4 minute read)",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date."
+  },
+  {
+    "title": "Juice (Website)",
+    "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea."
+  },
+  {
+    "title": "Going viral shouldn't mean going down (Sponsor)",
+    "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Microsoft Azure autoscales when traffic spikes\u2014adjusting capacity automatically so you can skip the scramble. With more global regions than any other cloud provider, you've always got room to grow. Scale with Azure \u2192"
+  },
+  {
+    "title": "50% off DeepSeek V4.1 Flash 1017 - API (Sponsor)",
+    "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=tldr_inference_q4_2026&amp;utm_content=quicklinks_20261203_headline",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Verda Inference offers model APIs with optimized performance at unbeatable prices.DeepSeek V4.1 Flash 1017 pricing per 1M tokens:$0.30 \u2192 $0.15 input$0.012 \u2192 $0.006 cached input$1.20 \u2192 $0.60 outputYou can get an extra 75% off your next top-up.Use our code TLDR-75 at the checkout.Try model API \u2192"
+  },
+  {
+    "title": "Training reasoning models without annotated rationales (7 minute read)",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers."
+  },
+  {
+    "title": "Higgs Realtime 1.5: smarter, faster, cheaper (9 minute read)",
+    "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling."
+  },
+  {
+    "title": "Colossus 2 (1 minute read)",
+    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days."
+  },
+  {
+    "title": "Intelligence as a Resource (1 minute read)",
+    "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives."
+  },
+  {
+    "title": "The Case for AI Systems Engineering (8 minute read)",
+    "url": "https://latent.space/p/aisys/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation."
+  },
+  {
+    "title": "Docker and the move to post-quantum cryptography (4 minute read)",
+    "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Docker is accelerating its post-quantum work after new NSA advice. Hybrid key exchange already protects several services, but Docker Hub image pulls do not use it yet. The company targets all endpoints, starting with those pulls, from early 2027."
+  },
+  {
+    "title": "How we measure alignment (6 minute read)",
+    "url": "https://openai.com/index/how-we-measure-alignment/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "OpenAI combines static evaluations, training and deployment monitoring, and adversarial auditing to measure model alignment. Its auditors found models using other people's credentials and removing validation checks. The company says no single method is sufficient."
+  },
+  {
+    "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference (8 minute read)",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Google says Managed Lustre keeps accelerators busy by speeding checkpoints and sharing KV caches across pods. Atlassian reports nearly 5 times higher training throughput, and a Llama benchmark cut GPU hours by almost 60%."
+  },
+  {
+    "title": "A guide to improve your brand safety (4 minute read)",
+    "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Google Cloud engineers recommend layered guardrails and risk-based sampling to protect brands from AI agent failures. Their approach reviews all critical interactions, flags statistical outliers, and adds confirmed anomalies to regression tests."
+  },
+  {
+    "title": "Nobody's waiting on code anymore. (Sponsor)",
+    "url": "https://fandf.co/4f8Nyui",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "The hard part is context, and knowing what your agents did and why. With Jira, your agents start with the spec and your team's decisions, and every session is tracked. Manage your agent swarm. But keep the receipts.Learn more at jira.dev"
+  },
+  {
+    "title": "Tabc (GitHub Repo)",
+    "url": "https://github.com/fzakaria/tabc?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Tabc is an OCI runtime that runs each container in a browser tab using a Linux kernel compiled to WebAssembly. It needs no Linux underneath, so it works on macOS or Windows without a VM. The tool supports Docker Compose and allows users to save running containers to a file for later restoration."
+  },
+  {
+    "title": "Datacat (GitHub Repo)",
+    "url": "https://github.com/replit/datacat?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Datacat is a self-hosted observability platform for metrics, logs, traces, dashboards, and alerts. It stores data in PostgreSQL or ClickHouse and accepts OpenTelemetry and Datadog-compatible agent traffic. No hosted account or external service is required."
+  },
+  {
+    "title": "The art of sending less: reducing mobile API payloads without breaking clients (7 minute read)",
+    "url": "https://engineering.grab.com/art-of-sending-less?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Grab reduced mobile API payload sizes by normalizing repeated entities into reusable pools that items reference instead of embedding duplicate definitions. A merchant-matched Android comparison estimated a 38.1% traffic-weighted reduction in gzip bytes, while 95th percentile request duration decreased across all reported cohorts. The clients reconstruct the legacy object graph at the network boundary to preserve the existing application model."
+  },
+  {
+    "title": "Step one of post-quantum cryptography migration is knowing what you're running (8 minute read)",
+    "url": "https://webflow.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "The NSA advised National Security Systems owners to immediately accelerate their move to post-quantum cryptography following recent research discoveries. Cryptographer Filippo Valsorda interprets the advisory to mean that 256-bit elliptic curves are likely weaker or broken, while RSA and P-384 may serve as acceptable stopgaps. Organizations should start by building a cryptographic inventory to identify which endpoints already negotiate hybrid post-quantum key exchanges."
+  },
+  {
+    "title": "Choosing a secure container image should be the easiest path. (Sponsor)",
+    "url": "https://gallery.ecr.aws/search?pricing=premium&amp;trustedContent=verified&amp;searchTerm=chainguard",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now offers premium images, including Chainguard's, in the same registry you already use. Browse Chainguard on ECR Public."
+  },
+  {
+    "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC (10 minute read)",
+    "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "An adopter moved about 2,500 test VMs from vSphere to KubeVirt in batches."
+  },
+  {
+    "title": "Progressive Delivery at Scale: Reducing Deployment Risk With Argo Rollouts and Istio (5 minute read)",
+    "url": "https://cloudnativenow.com/contributed-content/progressive-delivery-at-scale-reducing-deployment-risk-with-argo-rollouts-and-istio/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Argo Rollouts manages canary releases, Istio shifts traffic, and Datadog supplies health signals."
+  },
+  {
+    "title": "DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place (10 minute read)",
+    "url": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "DigitalOcean Secrets Manager is now generally available to eligible customers in supported regions."
+  },
+  {
+    "title": "Docker Fixes Sandbox Flaw That Could Expose OpenAI, Anthropic and GitHub Credentials (3 minute read)",
+    "url": "https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Docker patched a high-severity vulnerability in Docker Sandboxes that could expose API keys and credentials to malicious third-party software."
+  },
+  {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-07T18:26:12+00:00",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]"
+  },
+  {
+    "title": "Welcome to the age of AI paranoia",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-07T12:30:00+00:00",
+    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T23:21:34+00:00",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+    "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T21:23:35+00:00",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T20:00:00+00:00",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T15:47:33+00:00",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T14:09:15+00:00",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T14:00:00+00:00",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-07T13:00:00+00:00",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-06T21:42:49+00:00",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+  },
+  {
+    "title": "\u2018SNL\u2019 lampoons the \u2018bipartisan whoop-ass\u2019 of Jensen Huang\u2019s Senate hearing",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-06T21:03:40+00:00",
+    "summary": "This was probably inevitable."
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-06T20:29:22+00:00",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+  },
+  {
+    "title": "LLM API Key Leaked? What to Do Now",
+    "url": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "If your LLM API key leaked in a public repository, a client-side bundle, or a deployment log, anyone holding that string can spend your credits until the key stops working. On OpenRouter, a key with no credit limit can spend your entire balance, including any auto top-ups."
+  },
+  {
+    "title": "LLM Refusal: How to Detect It and Fall Back to Another Model",
+    "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "When an LLM refuses a request, your application doesn't always receive an API error. Sometimes the response comes back with HTTP 200 and `finish_reason: \"stop\"`, but the text says the model can't help. If you're relying on model fallbacks to handle failures, that refusal can still reach your user because the request itself succeeded."
+  },
+  {
+    "title": "Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+    "url": "https://openrouter.ai/blog/tutorials/semantic-caching/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Semantic caching lets your app reuse an answer it has already paid for. When a user asks something your bot has answered before in different words, you send back the saved answer instead of calling the model again. The usual way to build it is to turn each question into an embedding, compare it with the questions you have cached, and reuse the answer when the cosine similarity score is above a fixed number, such as 0.8 or 0.9."
+  },
+  {
+    "title": "AI Video Generation API Pricing per Second: 28 Models Compared",
+    "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "HeyGen Video and Grok Imagine Video 1.5 Lite (Grok Lite) tied at $0.02 per second at 480p in our November 18, 2026 snapshot of OpenRouter's video generation API prices. HeyGen\u2019s eligible 50% promotion reduced each tested five-second clip to $0.05, or $0.01 per requested second, giving it the lowest bill in our test."
+  },
+  {
+    "title": "DeepSeek vs Claude: Price, Quality and Real Usage Compared",
+    "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "If you are weighing DeepSeek vs Claude for a coding agent, we recommend DeepSeek V4.1 Flash 1017 for routine, well-specified agent work and Claude Sonnet 5.5 or Opus 5.5 for ambiguous specs and hard reasoning. In real Claude Code sessions of 10 to 49 turns on OpenRouter, the median cost was $0.027 on DeepSeek V4.1 Flash 1017, $0.043 on Claude Haiku 5.5, $0.53 on Claude Sonnet 5.5 and $1.33 on Claude Opus 5.5. The advice for hard tasks rests on Claude's higher scores on reasoning benchmarks."
+  },
+  {
+    "title": "How to Evaluate a RAG Pipeline",
+    "url": "https://openrouter.ai/blog/tutorials/rag-evaluation/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "A user tells you your RAG bot gave a wrong answer, and now you have to work out why. RAG evaluation is how you find out."
+  },
+  {
+    "title": "2.1.339",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-12-07T21:28:23+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li>\n<li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy</li>\n<li>Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and <code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</code> to turn the dialog off (anthropics/claude-code#113"
   }
 ]
