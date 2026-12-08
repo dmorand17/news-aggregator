@@ -494,5 +494,365 @@
     "category": "ChangeLogs",
     "published": "2026-12-07T21:28:23+00:00",
     "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li>\n<li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy</li>\n<li>Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and <code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</code> to turn the dialog off (anthropics/claude-code#113"
+  },
+  {
+    "title": "Close your AI governance gap with this field guide from SANS's Chris Cochran (Sponsor)",
+    "url": "https://www.sans.org/go/2026-ai-govern-field-guide?utm_medium=Sponsored_Content&amp;utm_source=TLDR&amp;utm_content=AIGovernFieldGuide_12.8.26&amp;utm_campaign=AI_Security_Maturity_Model_eBook_2026&amp;utm_rdetail=Global&amp;utm_goal=Leads&amp;utm_type=Global_Campaign",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Governance sets the ceiling on your entire AI security program. In the SANS AI Security Maturity Model, overall maturity can't rise more than one stage above your Govern score.The Govern Field Guide, by Chris Cochran, SANS Field CISO and VP of AI Security, breaks Govern into five scored capabilities, each with one specific move you can act on this week.Download the Govern Field Guide to raise your Govern score to Stage 3.See the full three-pillar framework in the AI Security Maturity Model eBook"
+  },
+  {
+    "title": "OpenAI routes some Codex users to GPT 6.3 Astra (3 minute read)",
+    "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "OpenAI is routing some Codex users to an unannounced model, referred to as \"Astra Next,\" which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency."
+  },
+  {
+    "title": "Cohere Transcribe 2 (6 minute read)",
+    "url": "https://cohere.com/blog/transcribe-2?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere."
+  },
+  {
+    "title": "Grok Build Launches Multiplayer Agents (2 minute read)",
+    "url": "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works."
+  },
+  {
+    "title": "\u201cUnverifiable\u201d tasks won't stop AI progress (26 minute read)",
+    "url": "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many difficult-to-verify tasks, and that could happen a lot faster with the discovery of more efficient learning algorithms."
+  },
+  {
+    "title": "Nine strange things Qwen4 did on one rented GPU (14 minute read)",
+    "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths. Despite memory optimizations with quantization, Chinese language outputs show more significant variances, and efforts to fix determinism only partial"
+  },
+  {
+    "title": "Your team built the app. Who gets the API key? (Sponsor)",
+    "url": "https://workos.com/atlas?utm_source=tldrai&amp;utm_medium=newsletter&amp;utm_campaign=q42026",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Ops built a renewals tracker in Cursor. Now it needs real company data for Monday's review. With WorkOS Atlas, an admin can approve the connection without handing the builder an API key. The tracker is private by default. Admins choose who can open it, and coworkers sign in with company SSO.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tRequest early access to WorkOS Atlas."
+  },
+  {
+    "title": "Copilot Fusion: #1 Among Coding Agents (9 minute read)",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5."
+  },
+  {
+    "title": "Meta's Mini-Frontier-Lab (GitHub Repo)",
+    "url": "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving."
+  },
+  {
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB (19 minute read)",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts."
+  },
+  {
+    "title": "Interoperable Context (4 minute read)",
+    "url": "https://interoperable-context.org/letter?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins suggests that interoperable context is both possible and useful."
+  },
+  {
+    "title": "Why I worry about superhuman AI persuasion (28 minute read)",
+    "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take significantly more actions to reduce, mitigate, and counteract the effects of superhuman AI manipulation."
+  },
+  {
+    "title": "AI Security RFP Template: Align Stakeholders and Build a Business Case (Sponsor)",
+    "url": "https://www.wiz.io/lp/ai-security-rfp-template?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=FY27Q3_INB_FORM_AI-Security-RFP-Template&amp;sfcid=701Vh00000l6WyIIAU&amp;utm_term=FY27Q4-tldr-ai-quicklinks-december&amp;utm_content=AI-Security-RFP-Template",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Rate vendors across 33 criteria, compare against benchmark answers, align cross-functional teams with pre-RFP readiness checklists, and apply six YES AND principles for engineering buy-in. Get the template"
+  },
+  {
+    "title": "You moved to AWS. Your scheduler didn't. (Sponsor)",
+    "url": "https://runmyjobs.redwood.com/lp/aws-orchestration?utm_source=tldr&amp;utm_medium=listing&amp;utm_campaign=ai_quicklink&amp;sp=CbDxG1chorySaAzZMkvWwTRY",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Legacy schedulers keep polling on an always-on clock, and your AWS bill shows it. RunMyJobs by Redwood replaces them with event-driven triggers via EventBridge, SQS, Lambda and more. Get a demo"
+  },
+  {
+    "title": "Grok 4.8 teaser hints at December 9 release date (4 minute read)",
+    "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7."
+  },
+  {
+    "title": "Live Imitation: Robot Learning in Minutes (12 minute read)",
+    "url": "https://aneeshers.github.io/live-imitation/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions."
+  },
+  {
+    "title": "Formally Verified ZDR AI Inference (18 minute read)",
+    "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy."
+  },
+  {
+    "title": "HappyWan (Website)",
+    "url": "https://www.happywan.com/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "HappyWan is a video generator that creates 45-second, 1080p videos in 21:9."
+  },
+  {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T21:31:00+00:00",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]"
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T19:40:46+00:00",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]"
+  },
+  {
+    "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T18:21:20+00:00",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]"
+  },
+  {
+    "title": "Canva\u2019s new AI agent can design across its entire platform",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T18:00:00+00:00",
+    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]"
+  },
+  {
+    "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]"
+  },
+  {
+    "title": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]"
+  },
+  {
+    "title": "The Verge\u2019s 2026 in review",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T13:35:49+00:00",
+    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters\u2019 reflections on the last 12 months of tech, political, and cultural trends. If you\u2019ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]"
+  },
+  {
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-08T11:35:34+00:00",
+    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]"
+  },
+  {
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T23:06:51+00:00",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T20:32:13+00:00",
+    "summary": "\u201cWhen you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,\u201d Kong told TechCrunch. \u201cAnd we think that's a huge missing link within agents today\u201d"
+  },
+  {
+    "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T20:08:46+00:00",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T19:45:07+00:00",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T18:04:02+00:00",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T18:00:00+00:00",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T17:00:38+00:00",
+    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+  },
+  {
+    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+  },
+  {
+    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T16:00:00+00:00",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T15:47:40+00:00",
+    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+  },
+  {
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T15:41:08+00:00",
+    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T15:01:22+00:00",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+  },
+  {
+    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T14:00:00+00:00",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+  },
+  {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T11:00:00+00:00",
+    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+  },
+  {
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Workload Authorization Grant: an open standard for secure agent access"
+  },
+  {
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Intuit\u2019s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved."
+  },
+  {
+    "title": "Claude Tag is now generally available in Slack",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team."
+  },
+  {
+    "title": "2.1.340",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-340",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-12-08T22:10:59+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li>\n<li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials</li>\n<li>Added warnings when a plugin that your organization set up can't be installed, and when <code>claude -p</code> can't save its transcript</l"
   }
 ]
