@@ -854,5 +854,493 @@
     "category": "ChangeLogs",
     "published": "2026-12-08T22:10:59+00:00",
     "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li>\n<li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials</li>\n<li>Added warnings when a plugin that your organization set up can't be installed, and when <code>claude -p</code> can't save its transcript</l"
+  },
+  {
+    "title": "Don't kneecap your agents with bad search (Sponsor)",
+    "url": "https://serpapi.com/tldr-ai-search",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Relying on hacky workarounds and second-rate indexes burns tokens and degrades agent performance. Instead, give them access to clean and structured web data from Google.SerpApi is the web search API that returns machine-readable, token-optimized results out of the box:\ud83d\udc49 Scrape Google and other search engines, then extract content directly from webpages for deeper research.\ud83d\udc49 Integrate with a simple GET request any agent can make, and get results in .md or .json any agent can read.\ud83d\udc49 Used by NVIDIA"
+  },
+  {
+    "title": "Nano Banana 3 (4 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K."
+  },
+  {
+    "title": "Muse Ember 1.1 (2 minute read)",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5."
+  },
+  {
+    "title": "State of AI 2026 (33 minute read)",
+    "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing."
+  },
+  {
+    "title": "Update-aware reasoning in an internal OpenAI model (14 minute read)",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment."
+  },
+  {
+    "title": "Framer AI workflows: put Framer's Agent to work (Sponsor)",
+    "url": "https://framer.link/07J0w5S",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Framer's Agent can now work on its own. With Automations, give it a task to run on a schedule, after a site deploy, or when someone submits a form. Connectors link it to tools like Notion and Slack, and the Slack Agent lets you ask about your site, make changes and publish right from Slack.Try Framer AI workflows"
+  },
+  {
+    "title": "Unhobbling agent harnesses (14 minute read)",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models."
+  },
+  {
+    "title": "Harness Adapters for All, Now! (26 minute read)",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness."
+  },
+  {
+    "title": "Hermes Agent (GitHub Repo)",
+    "url": "https://github.com/NousResearch/hermes-agent?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations."
+  },
+  {
+    "title": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control' (4 minute read)",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models."
+  },
+  {
+    "title": "Workload Authorization Grant: an open standard for secure agent access (4 minute read)",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog."
+  },
+  {
+    "title": "What's Still Open in That MCP Server? (Sponsor)",
+    "url": "https://jetstream.security/verified-mcp-catalog-listing/?utm_source=tldr&amp;utm_medium=newsletter&amp;utm_campaign=2026-12-04-q4fy27-plg-mcpcatalog&amp;utm_content=freedownload",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Before an agent runs an MCP server, check its record. JetStream's Verified MCP Catalog\u2122 shows what's fixed and what's still open across more than 100 signed servers. Free to browse."
+  },
+  {
+    "title": "Cited decisions from the live web in under one second. (Sponsor)",
+    "url": "https://parallel.ai/tldrai?utm_source=creator&amp;utm_medium=newsletter-paid",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Parallel's new Decisions API (WebJev) takes a question, checks the live web, and returns a cited answer with a probability. Try it free with up to $80 in credits."
+  },
+  {
+    "title": "RTFB: California Bills AB 1 and SB 27 (33 minute read)",
+    "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier."
+  },
+  {
+    "title": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App (9 minute read)",
+    "url": "https://ringleader.dev/blog/introducing-ringleader/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex."
+  },
+  {
+    "title": "Building Persistent Agents (48 minute read)",
+    "url": "https://www.langchain.com/blog/building-persistent-agents?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave."
+  },
+  {
+    "title": "Introducing Theta (67 minute read)",
+    "url": "https://weightspacelabs.ai/theta/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Theta is a foundation model trained directly on neural network weights."
+  },
+  {
+    "title": "Stripe Introduces Vault for Agent Payments (1 minute read)",
+    "url": "https://x.com/danhilltech/status/2130302583176581159?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data."
+  },
+  {
+    "title": "Got an AI observability question? New Relic will answer it live on Dec 17 (Sponsor)",
+    "url": "http://newrelic.com/events/product-pulse-live?utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=global-fy27-q3-product_pulse_live&amp;utm_content=tldr-newsletter_header_got_ai_observability&amp;utm_term=2026-12-09_tldr_devops&amp;sp=Uhl2NOjZlLaP_QMYONmpt9xM",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Product Pulse Live is New Relic's monthly 45-minute live session, and December's edition is all about AI Observability.The format is built around your questions: submit one when you register and the team will prioritize it in the live session, walking through solutions, best practices, and real use cases.You'll also get:A quick look at the newest releases and tools in Public PreviewCurated docs, step-by-step guides, and practical links to keepThe first session will be on Thursday, December 17, 8"
+  },
+  {
+    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights (10 minute read)",
+    "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model. New P7-VeraRubin UltraServers link 72 NVIDIA Rubin GPUs in one NVLink domain."
+  },
+  {
+    "title": "Kueue Adds Capacity-Aware Admission for Karpenter (4 minute read)",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Kueue v0.21 adds an alpha CapacityBuffer admission check that coordinates batch-job admission with Karpenter's capacity provisioning. Workloads wait for Karpenter's capacity signal before starting, and configurable timeouts release reserved quota if provisioning stalls. The integration requires alpha feature gates in both projects. Karpenter can currently report capacity before new nodes finish starting."
+  },
+  {
+    "title": "90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (26 minute read)",
+    "url": "https://shopify.engineering/rust?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Shopify rebuilt its Storefront Renderer in Rust over 90 days, merging nearly 20,000 pull requests to replace a system serving tens of billions of daily requests. The rewrite cut CPU utilization and median response time in half. A fleet of AI agents verified correctness against saved specs for every change."
+  },
+  {
+    "title": "Choosing a vendor-neutral AI coding harness (6 minute read)",
+    "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "CNCF's TAG Developer Experience evaluated eight CLI coding harnesses without ranking them. The authors conclude that vendor neutrality is not a yes or no property and offer a seven-area exit plan checklist."
+  },
+  {
+    "title": "Fixing a Bug with Formal Methods and Property-Based Testing (10 minute read)",
+    "url": "https://goteleport.com/blog/formal-methods-property-based-testing-p-language/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Russell Jones used the P language to model and fix a concurrency bug in Teleport where a metric value could get stuck after restarts. He then ported the formal specification to property-based tests in Go to prevent regressions, finding the process effective enough to merit the effort."
+  },
+  {
+    "title": "What happens when your AI agent runs code nobody reviewed?\ud83d\udd12 (Sponsor)",
+    "url": "https://aws.amazon.com/blogs/compute/nitro-sandboxes-hardware-isolation-for-every-eks-pod-ecs-task-and-ec2-workload/?trk=13e1a116-4119-4553-8fe9-8a0e55ad1341&amp;sc_channel=el",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "AI agents now write and execute code before a human ever sees it. AWS Nitro Sandboxes runs each agent in its own lightweight VM on Amazon EKS, with a dedicated kernel and the same hardware isolation that separates every EC2 instance. Untrusted, model generated code stays contained, with near bare metal performance. Deploy the Agent Sandbox on EKS blueprint \u2192 \ud83d\udce6"
+  },
+  {
+    "title": "Dpad (GitHub Repo)",
+    "url": "https://github.com/spar/dpad?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Dpad is a terminal UI and CLI for Docker and Podman that aggregates live stats, logs, and Compose project controls into a single screen. It maps reverse proxy routes and networks from Traefik, Caddy, and Nginx, and it runs on Linux, macOS, and Windows."
+  },
+  {
+    "title": "Linger (GitHub Repo)",
+    "url": "https://github.com/simplexai-labs/linger?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Linger is an open-source personal agent that runs a 125B model locally on consumer Macs and PCs with a 12 GB GPU. Its PolyStrata inference engine keeps a model's busiest experts on the GPU and the rest in RAM or on SSD to reduce memory usage. Zero token fees apply for local inference."
+  },
+  {
+    "title": "Bridge app-to-network diagnostics with Network Services Monitoring (3 minute read)",
+    "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Google Cloud's Network Services Monitoring, now in preview, gives GKE ambient networking built-in layer 4 metrics and service dependency maps without agents or code changes. Clicking through opens a pre-filtered VPC Flow Logs query for troubleshooting."
+  },
+  {
+    "title": "Is Parquet good enough for your logs? Benchmarking cold search on S3 (39 minute read)",
+    "url": "https://www.datadoghq.com/blog/log-search-engine-benchmark/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs. However, Parquet struggles with high-cardinality strings, which causes file sizes to balloon and query performance to drop. For low-cardinality data, Parquet offers a cost-effective alternative to traditional log indexes."
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11 (5 minute read)",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Unprivileged users can hijack TCP ports on Linux kernels since version 4.11."
+  },
+  {
+    "title": "CD Foundation Welcomes the CI/CD Cybersecurity Guide as a New Open Source Project (2 minute read)",
+    "url": "https://cd.foundation/blog/2026/12/01/new-project-cicd-cybersecurity-guide/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "The CI/CD Cybersecurity Guide became a new open source project of the Continuous Delivery Foundation."
+  },
+  {
+    "title": "Elastic Security's agentic AI for air-gapped SOCs with NVIDIA Nemotron (5 minute read)",
+    "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Elastic and NVIDIA published a reference architecture for running Nemotron 3 Ultra with Elastic Security in air-gapped environments."
+  },
+  {
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-09T23:19:04+00:00",
+    "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]"
+  },
+  {
+    "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-09T18:20:18+00:00",
+    "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]"
+  },
+  {
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-09T17:34:17+00:00",
+    "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]"
+  },
+  {
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-09T14:30:00+00:00",
+    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]"
+  },
+  {
+    "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-09T12:00:00+00:00",
+    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]"
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T02:00:00+00:00",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T00:38:14+00:00",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T22:26:39+00:00",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T22:19:32+00:00",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+  },
+  {
+    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T21:48:56+00:00",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+  },
+  {
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T21:17:22+00:00",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T20:53:13+00:00",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+  },
+  {
+    "title": "AI\u2019s Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T20:04:30+00:00",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+  },
+  {
+    "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T19:00:00+00:00",
+    "summary": "Anthropic is also releasing a curated page of public artifacts."
+  },
+  {
+    "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T17:50:19+00:00",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant."
+  },
+  {
+    "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T17:47:47+00:00",
+    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+  },
+  {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T17:00:00+00:00",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T16:30:00+00:00",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T15:25:26+00:00",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+  },
+  {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T14:30:00+00:00",
+    "summary": "Google has launched its own breed of cute little AI helpers."
+  },
+  {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else\u2019s too",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T14:00:00+00:00",
+    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+  },
+  {
+    "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-09T12:00:00+00:00",
+    "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]"
+  },
+  {
+    "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-08T23:54:44+00:00",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+  },
+  {
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)"
+  },
+  {
+    "title": "Find and build on artifacts your coworkers share",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "A new Explore page helps your team find what coworkers share, plus a public page for ideas"
+  },
+  {
+    "title": "Keep agents working while they wait for tools",
+    "url": "https://claude.com/resources/articles/async-tools",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Keep agents working while they wait for tools"
+  },
+  {
+    "title": "Subagents: How They Work and When They Save Money",
+    "url": "https://openrouter.ai/blog/tutorials/subagents/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "If your agent reads a lot of pages or calls a lot of tools, all of that text ends up in your main model's context. You pay the main model's price for every token of it. Subagents help by letting your main model hand that reading to a cheaper model. The cheaper model, called the worker, does the job in its own context and sends back only the answer. Your main model, called the orchestrator, never reads the pages."
+  },
+  {
+    "title": "What Are Claude Skills, and How Do They Work?",
+    "url": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-09T00:00:00+00:00",
+    "summary": "Most teams have instructions they want a model to follow every time, such as a release-notes format or the fields their billing system expects. Paste them all into the system prompt, and you send every one of those tokens on every request, even when the user asks about something else. Claude skills avoid that. A skill is a folder of instructions, reference files and scripts that Claude loads only when a task matches it. Until then, the model sees only the skill's name and a short description."
+  },
+  {
+    "title": "2.1.341",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-341",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-12-10T00:09:49+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li>\n<li>Self-hosted runner: Added <code>--health-host 127.0.0.1</code>, a <code>/readyz</code> page on the orchestrator, and metrics for refused model requests and for how sessions are released</li>\n<li>Self-hosted runner: Added startup warnings for hooks that can't run and host config that can't be read</li>\n"
   }
 ]
