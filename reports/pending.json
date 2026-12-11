@@ -1342,5 +1342,149 @@
     "category": "ChangeLogs",
     "published": "2026-12-10T00:09:49+00:00",
     "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li>\n<li>Self-hosted runner: Added <code>--health-host 127.0.0.1</code>, a <code>/readyz</code> page on the orchestrator, and metrics for refused model requests and for how sessions are released</li>\n<li>Self-hosted runner: Added startup warnings for hooks that can't run and host config that can't be read</li>\n"
+  },
+  {
+    "title": "What do Cursor, OpenAI, Anthropic, SpaceX, Entire, Airbnb, Nvidia, Uber, and Meta SI have in common? (Sponsor)",
+    "url": "https://buildkite.com/home/?utm_source=TLDR&amp;utm_medium=newsletter&amp;utm_campaign=2026-09-02_Primary_Buildkite&amp;utm_content=header_what_cursor_openai&amp;sp=rUOVskMSFkhCHt5MkLFodD0q",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-07T00:00:00+00:00",
+    "summary": "Buildkite, the CI orchestration platform for AI.We provide programmable primitives you co-ordinate, running only what changes, across any cloud, any chip, your secrets, your infra. Control without compromise.Build faster, more securely, more reliably, with the CI engineered for frontier scale, used by the teams setting the pace. You deserve better CI. Start with our 30-day trial. Kick the tires \u2192"
+  },
+  {
+    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T21:59:56+00:00",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T21:28:16+00:00",
+    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]"
+  },
+  {
+    "title": "Google\u2019s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T19:29:32+00:00",
+    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]"
+  },
+  {
+    "title": "Cryptography for normies",
+    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T17:37:01+00:00",
+    "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]"
+  },
+  {
+    "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T15:00:00+00:00",
+    "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]"
+  },
+  {
+    "title": "I wore Google\u2019s trendy new AI glasses for a week",
+    "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-10T14:00:00+00:00",
+    "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]"
+  },
+  {
+    "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-11T00:55:42+00:00",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  },
+  {
+    "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T21:20:03+00:00",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
+  },
+  {
+    "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T21:14:59+00:00",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+  },
+  {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T18:49:39+00:00",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+  },
+  {
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T16:39:55+00:00",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+  },
+  {
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T16:00:00+00:00",
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+  },
+  {
+    "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T15:20:13+00:00",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+  },
+  {
+    "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T14:58:02+00:00",
+    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+  },
+  {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-10T13:00:00+00:00",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+  },
+  {
+    "title": "Work has a new rhythm with Claude Duet",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-10T00:00:00+00:00",
+    "summary": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next."
+  },
+  {
+    "title": "2.1.345",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-345",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-12-10T22:11:56+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added a way to resume workflows that failed or that you stopped: press <code>p</code> in <code>/workflows</code>. Agents that had finished don't run again</li>\n<li>Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code</li>\n<li>Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in <code>/fast</c"
   }
 ]
