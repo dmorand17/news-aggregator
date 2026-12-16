@@ -230,5 +230,613 @@
     "category": "ChangeLogs",
     "published": "2026-12-15T00:09:59+00:00",
     "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>/eval-builder</code> (beta on paid Claude plans) to test <code>/code-review</code> on your past pull requests and see if a <code>REVIEW.md</code> change helps</li>\n<li>Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press <code>ctrl+x y</code> to always allow it or <code>ctrl+x o</code> to allow it once</li>\n<li>Added a prompt in VS Code and background sessions before a"
+  },
+  {
+    "title": "Multitasking making your head spin? (Sponsor)",
+    "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.457979384;dc_trk_aid=652216013;dc_trk_cid=266015082;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "It's never been harder to focus on one thing. You've got one tab open for logs, another for metrics. Half a dozen cloud services to monitor. Eight terminal windows open for your AI agents. And somewhere in there is the code you're actually trying to ship...Burnout is real. Distraction kills job satisfaction. Simplify your stack. Microsoft Azure brings together infrastructure, data, and AI across one integrated cloud platform. Less tool hopping. More building.Find your flow with Azure >>"
+  },
+  {
+    "title": "The New Gemini Agent (6 minute read)",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea."
+  },
+  {
+    "title": "OpenAI's Skydive (6 minute read)",
+    "url": "https://openai.com/index/meet-skydive/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "OpenAI launched Skydive, a ChatGPT feature that sees a Mac's screen and operates its apps in real time from spoken or typed requests. It works over 10 times faster than ChatGPT's existing computer use feature and is rolling out to Pro and Business Premium users."
+  },
+  {
+    "title": "GPT-6.3 Astra's System Card (12 minute read)",
+    "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "GPT-6.3 Astra demonstrates stronger jailbreak resistance and greater persistence when encountering obstacles. This post examines declining chain-of-thought monitorability, increased reasoning controllability on difficult math tasks, and gaps in OpenAI's safety disclosures, including missing external evaluation results and sycophancy measurements."
+  },
+  {
+    "title": "Collaboration beats routing (23 minute read)",
+    "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Collaborative multi-agent systems outperform traditional whole-task routing by delegating subtasks to appropriate models, providing a cost-effective solution for complex tasks. Experiments with Gemini 4 Neon and DeepSeek-V4.1-Flash demonstrate a 53.1% success rate at a reduced cost compared to hosted routers. Key factors for successful collaboration include letting the stronger model lead, tailoring hand-off instructions, and maintaining a warm prompt cache to minimize costs without sacrificing "
+  },
+  {
+    "title": "Live session today! Build AI access control like OpenAI and Anthropic (Sponsor)",
+    "url": "https://withpersona.com/events/preventing-ai-misuse?utm_source=tldr&amp;utm_medium=ppc&amp;utm_audience=&amp;utm_campaign=acq_ds_ai-misuse-tldr-ai-1215",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Hear how Persona's identity experts help AI companies implement the same solutions that power trusted access programs for frontier models. See how to screen users and businesses against sanctions and ownership risk without slowing down legitimate applicants, and fight novel threats such as identity mules and fraud rings. Join live or watch on-demand"
+  },
+  {
+    "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (57 minute read)",
+    "url": "https://sakana.ai/sakana-code-release/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Sakana Code is a high-performance, extensible coding agent built for transparency and deep customization. Fugu Max v2 is an orchestration model. Together, they push the Pareto frontier for cost-efficiency and agentic performance. Sakana Code is now available via a desktop application for macOS or a CLI for macOS and Linux, with Fugu Max v2 configured as the default model. Fugu Max v2 is also accessible directly through Sakana's API."
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash-1214 (Hugging Face Repo)",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "The DeepSeek-V4.1-Flash-1214 update systematically addresses key limitations from earlier versions. The model achieves overall performance on par with open-source models several times its size. It still trails leading proprietary models."
+  },
+  {
+    "title": "Code Proof For Everybody (13 minute read)",
+    "url": "https://research.meta.ai/blog/code-proof-for-everybody?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant."
+  },
+  {
+    "title": "GPT-6.3 Astra Is a Beast at Video Creation (6 minute read)",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "GPT-6.3 Astra makes animated videos without a video model by writing code around a few generated images. For one 30-second clip, it wrote a custom animation engine in C++, plus code for narration, music, and captions. In Blender, its 3D parrot looked great but moved awkwardly."
+  },
+  {
+    "title": "The Shrinking Half-Life of an Inference Advantage (9 minute read)",
+    "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "AI agents are commoditizing inference performance by making it dramatically cheaper to catch up to a known performance target. The agents that make it cheaper to optimize make it cheaper for everyone else to catch up. The more general an optimization, the faster it gets commoditized. The industry has historically been willing to sacrifice some hardware flexibility to save on expensive software engineering, but as the cost of specialization falls, it will likely become increasingly willing to mak"
+  },
+  {
+    "title": "Enforce your AI policy at runtime, on every agent action (Sponsor)",
+    "url": "https://tldr-tech-git-content-delinea-ai-policy-runtime-tldr.vercel.app/blog/ai-policy-runtime-authorization",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Nearly every company has an AI data-access policy, yet 87% of IT leaders report an agent overreached. Delinea extends identity security controls from the point of access to the moment of action. Find out how"
+  },
+  {
+    "title": "Your agent built the app. Now help it launch. (Sponsor)",
+    "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrai&amp;utm_medium=newsletter&amp;utm_campaign=explore&amp;utm_id=quicklinks",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Bring hosting, domains, and professional email into your AI agent's workflow with GoDaddy's APIs.\u2192 Explore the developer guides"
+  },
+  {
+    "title": "Compressing the World (17 minute read)",
+    "url": "https://xinmingtu.cn/blog/2026/compressing-the-world/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Models can learn far more than language."
+  },
+  {
+    "title": "A Model Router for Claude Enterprise (3 minute read)",
+    "url": "https://claude.com/resources/articles/auto-model-router?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Claude Enterprise admins can now turn on Auto, a model router in beta that picks Haiku, Sonnet, or Opus and an effort level from each chat's first message."
+  },
+  {
+    "title": "Muse to get Meeting bot, Games, and video editing features (3 minute read)",
+    "url": "https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Meta plans to update Muse with a meeting bot, multiplayer games, and video editing capabilities."
+  },
+  {
+    "title": "Claude Can Now Make Phone Widgets (2 minute read)",
+    "url": "https://claude.com/resources/articles/make-widgets?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app."
+  },
+  {
+    "title": "The AI Security Start Pack (Sponsor)",
+    "url": "https://www.wiz.io/lp/ai-security-starter-pack?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=FY27Q2_INB_FORM_AI-Security-Starter-Kit&amp;sfcid=701Vh00000cn7aRIAQ&amp;utm_term=FY27Q4-tldr-ai-primary-december&amp;utm_content=AI-Security-Bundle",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Unlock 7 of the most widely used AI security resources - bundled into one kit. This bundle is designed for both security leaders and practitioners - anyone who needs practical, implementation-ready resources to secure AI adoption, models, and agents across their environments.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tApply real-world checklists, templates, and best practices designed to secure AI adoption.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tWhat's included: \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tState of AI in the Cloud 2026CISO AI"
+  },
+  {
+    "title": "Introducing GPT-6.3 Astra (10 minute read)",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes more than a day, scoring 78.5% on OpenAI's hard math research set against 67.3% at max effort. It is rolling out now in "
+  },
+  {
+    "title": "Inkling 2 Mini Base (7 minute read)",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging Face and Tinker."
+  },
+  {
+    "title": "Can You Recover a Base Model From Its Chat Model? (15 minute read)",
+    "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million tokens and was still improving when stopped. That matters because most open labs ship only post-trained models, and base models are what training-"
+  },
+  {
+    "title": "The Superpowers plugin is probably making your AI coding agent worse (4 minute read)",
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went from $0.75 to $2.19. His read is that process instructions tell strong models things they can already work out, and that goals hold up better than "
+  },
+  {
+    "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons (36 minute read)",
+    "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout, and the longest horizons force up to 38 context compactions even with a 256K window. Meta says stronger models are starting to pace their own compu"
+  },
+  {
+    "title": "RetoolOS, the operating system for enterprise AI, launches soon (Sponsor)",
+    "url": "https://fandf.co/3Vo60Zb",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Every employee gets a personal agent that works in your business systems with their own permissions. IT manages rules and spend centrally. Rules are enforced outside the model, so no prompt can get around them. Get RetoolOS first \u2192"
+  },
+  {
+    "title": "Introducing Phonon Nano (11 minute read)",
+    "url": "https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro."
+  },
+  {
+    "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture (120 minute read)",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+\u03b5), and for rational \u03b5 the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every fixed number field, and OpenAI says it worked without knowledge of Alp\u00f6ge's earlier Claude-assisted announcement, whose Lean files state the result"
+  },
+  {
+    "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI (6 minute read)",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video."
+  },
+  {
+    "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point (11 minute read)",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged."
+  },
+  {
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act (7 minute read)",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing who uploads and downloads these models will help the US government identify attackers and deter future attacks."
+  },
+  {
+    "title": "Get AWS & Atlassian's 90-day AI expansion playbook (Sponsor)",
+    "url": "https://www.atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=P:twc*O:gdc*C:gated-pdf*H:fy27q2*I:tldr-aws-ai-ql-dec14*&amp;utm_sfdc-campaign_id=701QB00001FW2gSYAT",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "AI adoption is a done deal... in technical teams. But how do you get HR, Marketing, and everyone else to catch up? Start with this blueprint."
+  },
+  {
+    "title": "A Statement from Cryptography Researchers (10 minute read)",
+    "url": "https://cryptography-letter.ai/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards."
+  },
+  {
+    "title": "OpenFace (Website)",
+    "url": "https://openface.co/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors."
+  },
+  {
+    "title": "Big Dumb Networks (23 minute read)",
+    "url": "https://ispcol.potaroo.net/2026-12/bdn.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model."
+  },
+  {
+    "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10 (13 minute read)",
+    "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks."
+  },
+  {
+    "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs (37 minute read)",
+    "url": "https://unemploymentlabs.com/checkpoint-forensics-2?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba."
+  },
+  {
+    "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim (5 minute read)",
+    "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims."
+  },
+  {
+    "title": "Your IaC Pipeline Is Part of Your Perimeter: Lessons From the HashiCorp CI Incident (10 minute read)",
+    "url": "https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Spacelift reviews HashiCorp's December CI incident, in which unauthorized access to HCP Terraform led HashiCorp to suspend that service on December 9. The article argues for short-lived credentials, self-owned state, pinned dependencies, and trusting hashes published before December 5."
+  },
+  {
+    "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability (12 minute read)",
+    "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Grafana Labs released O11y-1 Flash, an open-weight 27-billion-parameter model that helps agents build dashboards, write queries, and investigate incidents through the Grafana MCP server. It completed 81.3 percent of benchmark tasks reliably versus 64.1 percent for the best Qwen result."
+  },
+  {
+    "title": "Introducing Dogbase: A high-performance analytical database for agents (5 minute read)",
+    "url": "https://www.datadoghq.com/blog/introducing-dogbase/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Datadog Dogbase is a managed SQL database for real-time analytics built to handle concurrent queries from AI agents. It is in private preview. Datadog already uses it as the backend for Agent Observability while claiming strong internal benchmark results without giving figures."
+  },
+  {
+    "title": "Configuration Drift Is an Incident Class, Not a Nuisance (5 minute read)",
+    "url": "https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Configuration drift should be treated as an incident class. At Lucid Motors, GitOps reconciliation cut drift tickets across 34 Kubernetes clusters from 24.3 a month to 0.9, while a read-only agent proposes Terraform fixes for human approval."
+  },
+  {
+    "title": "AI Vulnerability Remediation: Fixing Lags Finding (14 minute read)",
+    "url": "https://www.harness.io/blog/ai-vulnerability-remediation-bottleneck?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "AI has made finding vulnerabilities cheap while fixing them stays slow. Data from NVD shows Q3 2026 CVE publications at about three times the Q3 2025 pace. Track the exposure window and build a tested fast lane with rollback plans."
+  },
+  {
+    "title": "6 questions to ask before connecting an MCP server (Sponsor)",
+    "url": "https://jetstream.security/secure-mcp-catalog/?utm_source=tldr&amp;utm_medium=newsletter&amp;utm_campaign=2026-11-13-q4fy27-wp-verified-mcp-catalog-tldr&amp;utm_content=insight_cta_catalog_control_governing&amp;utm_term=2026-11-16_tldr_devops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "SaaS vendors get a security review. MCP servers often go to production with privileged credentials in minutes. Read the 6 questions to ask before you connect."
+  },
+  {
+    "title": "Aperture (GitHub Repo)",
+    "url": "https://github.com/therandomsecurityguy/aperture?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Aperture provides security observability for AI agents with post-quantum cryptography and observe-then-enforce governance. Its lightweight, cross-platform sensor runs on macOS, Linux, and Windows as a 10 MB static binary. The system supports lived findings, mid-flight kill switches to stop agents, and action-grain audit trails."
+  },
+  {
+    "title": "Introducing Supabase CLI v3 with Agentic Debugging (8 minute read)",
+    "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Supabase CLI v3 helps coding agents diagnose issues through read-only log access and database queries. Commands that support local execution now target the local stack by default, while remote changes require explicit confirmation. The release also makes pg-delta the default schema diff engine and introduces breaking changes that deployment pipelines must accommodate."
+  },
+  {
+    "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers (3 minute read)",
+    "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "LinkedIn runs self-managed Kubernetes across more than 500,000 bare-metal servers. Each data center splits into 20 maintenance zones, so a faulty fleet change affects about 5 percent of a site, and the company can patch the whole fleet in under 30 days."
+  },
+  {
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta (8 minute read)",
+    "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Meta uses Oblivious HTTP (OHTTP) to separate user identity from requests in WhatsApp and Messenger. The protocol routes encrypted traffic through a third-party relay to hide IP addresses, preventing Meta or third parties from linking specific users to their request contents. Meta also developed \"Chunked OHTTP\" to handle streaming responses for billions of users."
+  },
+  {
+    "title": "AWS + Sumo Logic: Putting AI teammates to work to automate security & observability (Sponsor)",
+    "url": "https://www.sumologic.com/events/sumo-logic-x-aws-automating-security-observability-operations-at-scale",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Sumo Logic and AWS experts discuss agent teammates that investigate complex incidents, identify monitoring gaps, and uncover cost savings, with evidence-backed findings and humans in control. Watch on demand (ungated)"
+  },
+  {
+    "title": "Realtime Replay is now generally available (6 minute read)",
+    "url": "https://supabase.com/blog/realtime-replay-generally-available?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Supabase Realtime Replay is generally available, allowing users to store and replay missed messages when a device reconnects or joins a channel."
+  },
+  {
+    "title": "CD Foundation \u2013 Project Updates December 2026 (12 minute read)",
+    "url": "https://cd.foundation/blog/2026/12/10/project-updates-dec-2026/?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "The Continuous Delivery Foundation's December update covers its seven open source projects."
+  },
+  {
+    "title": "Starting out as an engineer in 2027 (15 minute read)",
+    "url": "https://incident.io/blog/starting-out-as-an-engineer-in-2027?utm_source=tldrdevops",
+    "source": "DevOps",
+    "category": "TLDR",
+    "published": "2026-12-14T00:00:00+00:00",
+    "summary": "Moeed Chughtai of incident.io describes building a feature that lets internal apps use users' own third-party accounts through external MCP servers."
+  },
+  {
+    "title": "Gemini\u2019s computer use is now free on Mac",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T21:45:14+00:00",
+    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]"
+  },
+  {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T21:09:49+00:00",
+    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]"
+  },
+  {
+    "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T19:00:00+00:00",
+    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]"
+  },
+  {
+    "title": "Muse AI now has a Windows app",
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T18:46:25+00:00",
+    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]"
+  },
+  {
+    "title": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T18:12:17+00:00",
+    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]"
+  },
+  {
+    "title": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T16:46:04+00:00",
+    "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [&#8230;]"
+  },
+  {
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T16:30:00+00:00",
+    "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from [&#8230;]"
+  },
+  {
+    "title": "Public\u2019s new trading platform is built around AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T16:03:16+00:00",
+    "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [&#8230;]"
+  },
+  {
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T12:00:00+00:00",
+    "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how [&#8230;]"
+  },
+  {
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-15T11:30:59+00:00",
+    "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device [&#8230;]"
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-16T03:42:00+00:00",
+    "summary": "Muse app will be available only on iOS in India at launch"
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T23:48:41+00:00",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+  },
+  {
+    "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T23:35:00+00:00",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T21:34:10+00:00",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+  },
+  {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T20:49:47+00:00",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+  },
+  {
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T20:28:45+00:00",
+    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+  },
+  {
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T19:48:51+00:00",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done."
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T15:11:14+00:00",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T14:00:00+00:00",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+  },
+  {
+    "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T12:41:58+00:00",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
+  },
+  {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T12:24:20+00:00",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
+  },
+  {
+    "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-15T12:00:00+00:00",
+    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+  },
+  {
+    "title": "Bringing Salesforce into Claude",
+    "url": "https://claude.com/resources/articles/salesforce-in-claude",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin."
+  },
+  {
+    "title": "Making Claude Science easier to use and share",
+    "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "source": "Claude Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Researchers can now use Claude Science alongside their other projects and tools in Claude."
+  },
+  {
+    "title": "Decisions API v1: Decisions and Extractions, one endpoint",
+    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+    "source": "OpenRouter Blog",
+    "category": "Developer Platforms",
+    "published": "2026-12-15T00:00:00+00:00",
+    "summary": "Decisions API v1 unifies calibrated judgments and typed extractions behind a single endpoint: one keyed questions map, sixteen question types, one generation, and one bill."
+  },
+  {
+    "title": "2.1.348",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-348",
+    "source": "Claude Code",
+    "category": "ChangeLogs",
+    "published": "2026-12-16T00:18:01+00:00",
+    "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>attachments</code> to the input of <code>UserPromptSubmit</code> hooks: the images and documents sent with the prompt, with a file path for each image</li>\n<li>Added keys to select text and open links in fullscreen mode: <code>Shift+Left</code> at an empty prompt shows a cursor to select from, and <code>Ctrl+]</code> opens the link under it</li>\n<li>Added <code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code>: with it set, <code>claude -p</code> re"
   }
 ]
