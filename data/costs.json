@@ -1638,5 +1638,15 @@
     "output_tokens": 7315,
     "cache_read_tokens": 198144,
     "web_searches": 7
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T21:24:56.720766+00:00",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "cost_usd": 0.088977488,
+    "input_tokens": 205152,
+    "output_tokens": 23895,
+    "cache_read_tokens": 147584,
+    "web_searches": 6
   }
 ]
