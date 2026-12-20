@@ -70,5 +70,37 @@
     "category": "ChangeLogs",
     "published": "2026-12-19T00:08:53+00:00",
     "summary": "<p><strong>Added</strong></p>\n<ul>\n<li>Added <code>earlier_results</code> to <code>claude -p --output-format json</code>: the answers of earlier turns, when background work starts another turn</li>\n<li>Added <code>ctrl+x d</code> to deny a blocked site or command and go on to the next prompt</li>\n<li>Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set <code>CLAUDE_CODE_IMAGE_THUMBNAILS=0</code> to turn them off</li>\n"
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-20T11:59:15+00:00",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]"
+  },
+  {
+    "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-20T16:10:00+00:00",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-19T20:43:28+00:00",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-19T20:05:57+00:00",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
   }
 ]
