@@ -30,5 +30,69 @@
     "category": "News Sites",
     "published": "2026-12-26T18:25:12+00:00",
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+  },
+  {
+    "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-28T15:13:10+00:00",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]"
+  },
+  {
+    "title": "I\u2019m ready to hand my inbox over to AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-28T13:00:00+00:00",
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]"
+  },
+  {
+    "title": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-28T12:30:00+00:00",
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]"
+  },
+  {
+    "title": "The AI race to where?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-28T12:00:00+00:00",
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-28T21:27:00+00:00",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-28T20:33:01+00:00",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-27T22:15:00+00:00",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\""
+  },
+  {
+    "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-27T19:32:22+00:00",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
   }
 ]
