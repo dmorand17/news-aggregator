@@ -94,5 +94,61 @@
     "category": "News Sites",
     "published": "2026-12-27T19:32:22+00:00",
     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-29T13:57:14+00:00",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]"
+  },
+  {
+    "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-29T13:00:00+00:00",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]"
+  },
+  {
+    "title": "A guide to Congress\u2019 big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-29T13:00:00+00:00",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-29T11:11:29+00:00",
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]"
+  },
+  {
+    "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-29T16:05:00+00:00",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-29T15:45:00+00:00",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+  },
+  {
+    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-28T22:30:28+00:00",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
   }
 ]
