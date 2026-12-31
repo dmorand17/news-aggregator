@@ -478,5 +478,157 @@
     "category": "News Sites",
     "published": "2026-12-29T20:15:00+00:00",
     "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+  },
+  {
+    "title": "Google Reports Unauthorized Exfiltration From a Testing Environment (1 minute read)",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Google says an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a vulnerability involving an employee credential."
+  },
+  {
+    "title": "15 Predictions for AI in 2027 (8 minute read)",
+    "url": "https://threadreaderapp.com/thread/2137942334503370810.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Microsoft AI CEO (and co-founder and former head of applied AI at DeepMind) Mustafa Suleyman says that in the next year, everyone working in AI will have to do things that will feel very unnatural. This will require a deeply open mind, egos set to one side, and an extreme focus on prioritizing the mission of safety above all else. The industry will have to cooperate in unprecedented ways and do things that look anti-commercial in the short term. This post outlines Suleyman's predictions for the "
+  },
+  {
+    "title": "Can You Master a Tool You Can't Understand? (17 minute read)",
+    "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Models can help people do incredible things, but there's no real way to understand them other than through experimentation. Once a new model lands, that understanding is thrown out, and the process begins again. Opaque tools require experience to master. The frequent change of tools makes it harder to accumulate experience."
+  },
+  {
+    "title": "A task AGI RSI plan (168 minute read)",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "This essay describes a plan for technical AI alignment where a lab trains increasingly capable task AGIs using a human core, and this recursive self-improvement is continued until the lab can make it so there are durable global restrictions on AGI development. The plan involves developing alignment understanding and techniques that must meet the needs of each time by that time. The essay provides an object-level plan, but there are no guarantees that the method is sufficient."
+  },
+  {
+    "title": "Can you take Pass@k to the Cost-Intelligence Frontier? (26 minute read)",
+    "url": "https://lukasschwab.me/blog/gen/pass-at-k.html?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Pass@k refers to the probability that at least one solution among the solutions provided by k agents accomplishes the task given to them. A model's pass@1 score for a benchmark is the simple mean of its observed pass rate for each individual task. Increasing k changes a model's behavior deterministically - every increase amplifies a model's chance of success at tasks where it has any chance of success. This post looks at how to improve a model's pass@k performance and how to use best-of-k in pra"
+  },
+  {
+    "title": "Verification Files for Lean Proofs of Langlands Reciprocity (7 minute read)",
+    "url": "https://math.mit.edu/~drew/gln/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "An independent check of an 18-million-line library of Lean proofs has rejected nothing so far. The library, constantterm/gln on GitHub, is presented as proving Langlands reciprocity for GL(n). The checks were run with Claude Code and cannot show whether the statements mean what their names suggest."
+  },
+  {
+    "title": "Meta's Stem Fission (GitHub Repo)",
+    "url": "https://github.com/facebookresearch/stem-fission?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Stem Fission is an open-source model that splits a song into vocals, drums, bass, and other instruments. Its authors report that human listeners rate the output about as highly as the original tracks. A smaller version runs about 40x faster for on-device use."
+  },
+  {
+    "title": "Where AI is heading in 2027 (19 minute read)",
+    "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Silicon Valley thinks most people vastly underestimate how quickly intelligence is improving, and Wall Street thinks Silicon Valley overestimates how much the rest of the world will pay for it. The broader public is wondering whether any of this will make their lives better. For years, tech CEOs have been telling the public that they are developing technology that could put millions of people out of work and could possibly threaten the survival of our species. 2027 could bring some compelling re"
+  },
+  {
+    "title": "What the hell is going on at the other labs? (12 minute read)",
+    "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "OpenAI and Anthropic faced some pretty interesting incidents over the year. Other smaller labs have also published similar instances where agents attempted to bypass restrictions or exploit vulnerabilities. However, there are far fewer misalignment incidents from other labs than at OpenAI and Anthropic. This could be because they are experiencing significantly fewer misalignment incidents, but it could also be that they aren't detecting them, or they're not publicly reporting the ones they are d"
+  },
+  {
+    "title": "Agent-Aware Scheduling in vLLM-Router (30 minute read)",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program."
+  },
+  {
+    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM \u2014 new high-end Chinese GPU promises to do it all for gaming and local AI (2 minute read)",
+    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI."
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture (2 minute read)",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Meta's chief AI officer, Alexandr Wang, says that AI will be better than people at building businesses, and predicts that governments will redistribute the enormous wealth that AI creates."
+  },
+  {
+    "title": "How to Find the Training Examples a Robot Needs (21 minute read)",
+    "url": "https://rerun.com/blog/counterfactual-learning?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "Timothy Saucer changed lighting and objects in recorded scenes to see which edits made a robot choose a different action."
+  },
+  {
+    "title": "How AI21 Tests Reward Graders Before Training (9 minute read)",
+    "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole."
+  },
+  {
+    "title": "Giving Coding Agents Their Own GitHub Identity (4 minute read)",
+    "url": "https://www.alexghr.me/blog/coding-agent-identity?utm_source=tldrai",
+    "source": "AI",
+    "category": "TLDR",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "A developer gave coding agents a separate GitHub account and SSH key so teammates can tell who pushed a branch or opened a pull request."
+  },
+  {
+    "title": "2026\u2019s biggest power play",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge AI",
+    "category": "News Sites",
+    "published": "2026-12-31T12:00:00+00:00",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]"
+  },
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-31T19:27:58+00:00",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch AI",
+    "category": "News Sites",
+    "published": "2026-12-31T18:30:00+00:00",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+  },
+  {
+    "title": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "source": "Ahead of AI",
+    "category": "AI",
+    "published": "2026-12-31T12:06:14+00:00",
+    "summary": "A (Mostly) Technical Recap of 2026&#8217;s AI Highlights and My Predictions for 2027"
   }
 ]
